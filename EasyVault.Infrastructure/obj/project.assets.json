@@ -1,0 +1,119 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "EasyVault.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "EasyVault.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/EasyVault.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/EasyVault.Application.dll": {}
+        }
+      },
+      "EasyVault.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/EasyVault.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/EasyVault.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EasyVault.Application/1.0.0": {
+      "type": "project",
+      "path": "../EasyVault.Application/EasyVault.Application.csproj",
+      "msbuildProject": "../EasyVault.Application/EasyVault.Application.csproj"
+    },
+    "EasyVault.Domain/1.0.0": {
+      "type": "project",
+      "path": "../EasyVault.Domain/EasyVault.Domain.csproj",
+      "msbuildProject": "../EasyVault.Domain/EasyVault.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "EasyVault.Application >= 1.0.0",
+      "EasyVault.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\HomePC\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\HomePC\\source\\repos\\EasyVault\\EasyVault.Infrastructure\\EasyVault.Infrastructure.csproj",
+      "projectName": "EasyVault.Infrastructure",
+      "projectPath": "C:\\Users\\HomePC\\source\\repos\\EasyVault\\EasyVault.Infrastructure\\EasyVault.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\HomePC\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\HomePC\\source\\repos\\EasyVault\\EasyVault.Infrastructure\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\HomePC\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\HomePC\\source\\repos\\EasyVault\\EasyVault.Application\\EasyVault.Application.csproj": {
+              "projectPath": "C:\\Users\\HomePC\\source\\repos\\EasyVault\\EasyVault.Application\\EasyVault.Application.csproj"
+            },
+            "C:\\Users\\HomePC\\source\\repos\\EasyVault\\EasyVault.Domain\\EasyVault.Domain.csproj": {
+              "projectPath": "C:\\Users\\HomePC\\source\\repos\\EasyVault\\EasyVault.Domain\\EasyVault.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

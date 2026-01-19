@@ -1,0 +1,11 @@
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\bin\Debug\net8.0\EasyVault.Domain.deps.json
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\bin\Debug\net8.0\EasyVault.Domain.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\bin\Debug\net8.0\EasyVault.Domain.pdb
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.AssemblyInfoInputs.cache
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.AssemblyInfo.cs
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.csproj.CoreCompileInputs.cache
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\refint\EasyVault.Domain.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.pdb
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\ref\EasyVault.Domain.dll

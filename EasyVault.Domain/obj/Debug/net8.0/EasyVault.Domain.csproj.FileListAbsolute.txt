@@ -9,3 +9,4 @@ C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVau
 C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\refint\EasyVault.Domain.dll
 C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.pdb
 C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\ref\EasyVault.Domain.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Domain\obj\Debug\net8.0\EasyVault.Domain.sourcelink.json

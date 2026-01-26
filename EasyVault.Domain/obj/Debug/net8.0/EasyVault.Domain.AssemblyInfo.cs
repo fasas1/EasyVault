@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EasyVault.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0a791c98ee888acb36636347f683198f8714880")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56a01320663125349e8e6ea406e608f555e77334")]
 [assembly: System.Reflection.AssemblyProductAttribute("EasyVault.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EasyVault.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

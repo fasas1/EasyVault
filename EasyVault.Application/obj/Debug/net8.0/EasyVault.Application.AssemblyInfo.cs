@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EasyVault.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+150f22ee4e5b4a704b792abf6452dbcbc9dcdc66")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af29d19c67db036ce81692e8703a40a4ce787317")]
 [assembly: System.Reflection.AssemblyProductAttribute("EasyVault.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EasyVault.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

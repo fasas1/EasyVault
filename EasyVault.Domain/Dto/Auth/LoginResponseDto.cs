@@ -4,9 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace EasyVault.Domain.Dto
+namespace EasyVault.Domain.Dto.Auth
 {
-    internal class LoginResponseDto
+    public class LoginResponseDto
     {
+        public string Role { get; set; } = string.Empty;
+        public string Token { get; set; } = string.Empty;
     }
 }

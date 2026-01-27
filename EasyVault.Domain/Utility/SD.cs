@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace EasyVault.Domain.Utility
 {
-    internal class SD
+    public class SD
     {
+        public const string Role_Admin = "admin";
+        public const string Role_Staff = "staff";
     }
 }

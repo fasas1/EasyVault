@@ -6,29 +6,51 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace EasyVault.Domain.Entities
+namespace EasyVault.Domain.Entities;
+
+public class Wallet
 {
-    public class Wallet
+    public Guid Id { get; private set; }
+    public string UserId { get; private set; } = string.Empty;
+    public decimal Balance { get; private set; }
+    public string Currency { get; private set; } = "NGN";
+    public DateTime CreatedAt { get; private set; }
+    public DateTime UpdatedAt { get; private set; }
+
+    // Navigation properties
+    public ApplicationUser ApplicationUser { get; private set; } = null!;
+    public ICollection<Transaction> SentTransactions { get; private set; } = new List<Transaction>();
+    public ICollection<Transaction> ReceivedTransactions { get; private set; } = new List<Transaction>();
+
+    private Wallet() { }
+
+    public static Wallet Create(string userId, string currency = "USD")
     {
-        [Key]
-        public Guid Id { get; set; } = Guid.NewGuid();
+        return new Wallet
+        {
+            UserId = userId,
+            Currency = currency,
+            Balance = 0,
+            CreatedAt = DateTime.UtcNow,
+            UpdatedAt = DateTime.UtcNow
+        };
+    }
 
-        [Required]
-        public Guid UserId { get; set; } // Foreign Key
+    public void Deposit(decimal amount)
+    {
+        if (amount <= 0)
+            throw new ArgumentException("Amount must be positive");
+        Balance += amount;
+        UpdatedAt = DateTime.UtcNow;
+    }
 
-        [Required]
-        [MaxLength(3)]
-        public string Currency { get; set; } = "NGN"; // ISO 4217: USD, NGN, EUR
-
-        [Required]
-        [Column(TypeName = "decimal(18,2)")] 
-        public decimal Balance { get; set; } = 0.00m;
-        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
-
-        // Navigation properties
-        public ApplicationUser ApplicationUser { get; set; } = null!; 
-        public ICollection<Transaction> SentTransactions { get; set; } = new List<Transaction>();
-        public ICollection<Transaction> ReceivedTransactions { get; set; } = new List<Transaction>();
-
+    public void Withdraw(decimal amount)
+    {
+        if (amount <= 0)
+            throw new ArgumentException("Amount must be positive");
+        if (Balance < amount)
+            throw new InvalidOperationException("Insufficient funds");
+        Balance -= amount;
+        UpdatedAt = DateTime.UtcNow;
     }
 }

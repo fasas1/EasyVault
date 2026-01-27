@@ -22,8 +22,7 @@ namespace EasyVault.Domain.Entities
         [Column(TypeName = "decimal(18,2)")]
         public decimal Amount { get; set; }
 
-        [Required]
-        [MaxLength(3)]
+      
         public string Currency { get; set; } = string.Empty;
 
         [Required]

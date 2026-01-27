@@ -1,0 +1,16 @@
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\bin\Debug\net8.0\EasyVault.Application.deps.json
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\bin\Debug\net8.0\EasyVault.Application.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\bin\Debug\net8.0\EasyVault.Application.pdb
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\bin\Debug\net8.0\EasyVault.Domain.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\bin\Debug\net8.0\EasyVault.Domain.pdb
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.csproj.AssemblyReference.cache
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.AssemblyInfoInputs.cache
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.AssemblyInfo.cs
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.csproj.CoreCompileInputs.cache
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.sourcelink.json
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVaul.3DC99EF8.Up2Date
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\refint\EasyVault.Application.dll
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\EasyVault.Application.pdb
+C:\Users\HomePC\source\repos\EasyVault\EasyVault.Application\obj\Debug\net8.0\ref\EasyVault.Application.dll

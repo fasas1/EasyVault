@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace EasyVault.Domain.Dto
+namespace EasyVault.Domain.Dto.Wallet
 {
-    internal class CreateWalletDto
+    public class CreateWalletDto
     {
     }
 }

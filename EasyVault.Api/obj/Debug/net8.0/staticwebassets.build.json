@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "n1U0cqhxQz9MLjvmerOlfISvHuqL7HEuU790AdYs8Ow=",
+  "Source": "EasyVault.Api",
+  "BasePath": "_content/EasyVault.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

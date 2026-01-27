@@ -17,25 +17,12 @@ namespace EasyVault.Domain.Entities
         public Guid Id { get; set; } = Guid.NewGuid();    
         public Guid? FromWalletId { get; set; }
         public Guid? ToWalletId { get; set; }
-
-        [Required]
-        [Column(TypeName = "decimal(18,2)")]
-        public decimal Amount { get; set; }
-
-      
+        public decimal Amount { get; set; }    
         public string Currency { get; set; } = string.Empty;
-
-        [Required]
-        [MaxLength(50)]
         public string Reference { get; set; } = string.Empty; 
 
-        [Required]
         public TransactionStatus Status { get; set; } = TransactionStatus.Pending;
-
-        [Required]
         public TransactionType Type { get; set; }
-
-        [MaxLength(500)]
         public string? Description { get; set; }
 
         public decimal? ExchangeRate { get; set; } // For currency conversion
@@ -46,5 +33,23 @@ namespace EasyVault.Domain.Entities
         // Navigation properties
         public Wallet? FromWallet { get; set; }
         public Wallet? ToWallet { get; set; }
+
+
+        public static string GenerateReference()
+        {
+            var datePart = DateTime.UtcNow.ToString("yyyyMMdd");
+            var randomPart = Guid.NewGuid().ToString("N").Substring(0, 8).ToUpper();
+            return $"TXN_{datePart}_{randomPart}";
+        }
+        public void MarkAsSuccess()
+        {
+            Status = TransactionStatus.Success;
+            CompletedAt = DateTime.UtcNow;
+        }
+        public void MarkAsFailed()
+        {
+            Status = TransactionStatus.Failed;
+            CompletedAt = DateTime.UtcNow;
+        }
     }
 }

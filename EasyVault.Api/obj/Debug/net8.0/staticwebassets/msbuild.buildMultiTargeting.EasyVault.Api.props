@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\EasyVault.Api.props" />
-</Project>

@@ -31,8 +31,8 @@ namespace EasyVault.Domain.Entities
         public DateTime? CompletedAt { get; set; }
 
         // Navigation properties
-        public Wallet? FromWallet { get; set; }
-        public Wallet? ToWallet { get; set; }
+        public virtual Wallet? FromWallet { get; set; }
+        public virtual Wallet? ToWallet { get; set; }
 
 
         public static string GenerateReference()

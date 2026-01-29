@@ -60,16 +60,16 @@ namespace EasyVault.Infrastructure.Data
                 entity.Property(e => e.Reference).HasMaxLength(50);
                 entity.Property(e => e.Description).HasMaxLength(500);
 
-                entity.HasOne(t => t.FromWallet)              // Transaction has one FromWallet
-                       .WithMany(w => w.SentTransactions)      // Wallet has many sent transactions
-                       .HasForeignKey(t => t.FromWalletId)     // Foreign key is FromWalletId
-                       .OnDelete(DeleteBehavior.Restrict)      // Don't delete transactions when wallet deleted
-                       .IsRequired(false);                     // Nullable (deposits don't have FromWallet)
+                entity.HasOne(t => t.FromWallet)              
+                       .WithMany(w => w.SentTransactions)      
+                       .HasForeignKey(t => t.FromWalletId)     
+                       .OnDelete(DeleteBehavior.Restrict)     
+                       .IsRequired(false);                   
 
 
-                entity.HasOne(t => t.ToWallet)                // Transaction has one ToWallet
-                      .WithMany(w => w.ReceivedTransactions)  // Wallet has many received transactions
-                      .HasForeignKey(t => t.ToWalletId)       // Foreign key is ToWalletId
+                entity.HasOne(t => t.ToWallet)               
+                      .WithMany(w => w.ReceivedTransactions)  
+                      .HasForeignKey(t => t.ToWalletId)       
                       .OnDelete(DeleteBehavior.Restrict)
                       .IsRequired(false);
             });

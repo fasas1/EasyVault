@@ -9,8 +9,8 @@ namespace EasyVault.Domain.Interface
 {
  public interface IWalletRepository : IRepository<Wallet>
   {
-        Task<IEnumerable<Wallet>> GetUserWalletsAsync(Guid userId);
-        Task<Wallet?> GetWalletByCurrencyAsync(Guid userId, string currency);
-        Task<decimal> GetTotalBalanceInCurrencyAsync(Guid userId, string targetCurrency);
+        Task<IEnumerable<Wallet>> GetUserWalletsAsync(string userId);   
+        Task<Wallet?> GetWalletByCurrencyAsync(string userId, string currency);
+        Task<decimal> GetTotalBalanceInCurrencyAsync(string userId, string targetCurrency);
     }
 }
